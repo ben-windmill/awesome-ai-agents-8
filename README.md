@@ -477,6 +477,7 @@ Table of Contents:
 - [trycua/cua](https://github.com/trycua/cua) (36584 Python) - c/ua is a high-performance framework that enables AI agents to control full macOS and Linux operating systems within secure, lightweight virtual containers on Apple Silicon Macs, supporting complex autonomous workflows and LLM integration.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) (34293 Rust) - A pure-Rust headless 3D polyhedral modeling engine for AI agents, offered as a CLI, WASM module and MCP server with a compact pipe language.
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) (27930 Rust) - Local-first Rust search engine and MCP server that indexes code, docs, logs and files for BM25, vector and hybrid search with an Elasticsearch-compatible API.
+- [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams. traxy agents find the buyers already talking about what you sell. Find B2B leads, run ICP prospecting MCP workflows, and launch LinkedIn & email outbound via OAuth remote MCP (https://api.traxy.ai/api/v1/mcp).
 
 ## Multimodal AI & Vision Agents
 
